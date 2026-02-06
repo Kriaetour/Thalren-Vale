@@ -1,14 +1,17 @@
 import unittest
+import os
 import sys
-sys.path.append('src') # Add src to path to allow importing modules from src
-from player import Player
-from item import Item, Weapon, Armor, Consumable, Spellbook, RecipeScroll
-from ability import Ability
-from skill import Skill
-from quest import Quest
-from monster import Monster
-from npc import NPC, Shopkeeper, Banker, Guard, QuestGiver
-import main # Import main to access game_state and other global functions/data
+# Ensure project root is on sys.path so tests can import the top-level Modules package
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+# Modules package is at project root now; import directly from Modules
+from Modules.player import Player
+from Modules.item import Item, Weapon, Armor, Consumable, Spellbook, RecipeScroll
+from Modules.recipe import Recipe
+from Modules.ability import Ability
+from Modules.skill import Skill
+from Modules.quest import Quest
+from Modules.monster import Monster
+from Modules.npc import NPC, Shopkeeper, Banker, Guard, QuestGiver
 
 
 class TestPlayer(unittest.TestCase):

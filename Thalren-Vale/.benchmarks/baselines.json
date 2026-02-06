@@ -1,0 +1,14 @@
+{
+  "viewport": {
+    "non_deterministic_total": 0.05905032157897949,
+    "non_deterministic_per_run": 5.9050321578979495e-05,
+    "deterministic_total": 0.0,
+    "deterministic_per_run": 0.0,
+    "runs": 1000
+  },
+  "slots": {
+    "no_slots_bytes": 131960,
+    "with_slots_bytes": -33984,
+    "instances": 1000
+  }
+}
